@@ -1,0 +1,13 @@
+/data/
+/backup-before-*/
+/classification-backups/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+client_secret*.json
+.DS_Store
+*.zip
+*.tmp
